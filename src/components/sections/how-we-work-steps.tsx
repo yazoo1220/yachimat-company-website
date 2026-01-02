@@ -1,7 +1,11 @@
 import { Container } from "@/components/ui/container";
-import { howWeWorkSteps } from "@/lib/data/home";
+import { getHowWeWorkSteps } from "@/lib/data/home";
+import { getLocale } from "next-intl/server";
 
-export function HowWeWorkSteps() {
+export async function HowWeWorkSteps() {
+  const locale = (await getLocale()) as "ja" | "en";
+  const steps = getHowWeWorkSteps(locale);
+
   return (
     <section className="pb-16 md:pb-20">
       <Container className="space-y-6">
@@ -12,7 +16,7 @@ export function HowWeWorkSteps() {
           </div>
         </div>
         <div className="grid gap-4 md:grid-cols-2">
-          {howWeWorkSteps.map((step, idx) => (
+          {steps.map((step, idx) => (
             <div key={step.title} className="rounded-2xl border border-white/10 bg-white/5 p-5 space-y-2">
               <p className="text-xs text-muted">Step {idx + 1}</p>
               <h3 className="text-lg font-semibold">{step.title}</h3>

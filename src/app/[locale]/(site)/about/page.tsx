@@ -2,10 +2,16 @@ import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { getLocale, getTranslations } from "next-intl/server";
 
+interface Belief {
+  number: string;
+  title: string;
+  desc: string;
+}
+
 export default async function AboutPage() {
   const locale = await getLocale();
   const t = await getTranslations("about");
-  const beliefs = t.raw("beliefs") as any;
+  const beliefs = t.raw("beliefs") as Belief[];
   return (
     <div className="min-h-screen bg-surface">
       {/* Page Header */}
@@ -33,7 +39,7 @@ export default async function AboutPage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-xl md:text-2xl font-semibold mb-3">{belief.title}</h3>
-                  <p className="text-muted">{belief.description}</p>
+                  <p className="text-muted">{belief.desc}</p>
                 </div>
               </div>
             ))}

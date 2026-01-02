@@ -1,8 +1,11 @@
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
-import { serviceOffering } from "@/lib/data/home";
+import { getLocale } from "next-intl/server";
+import { getServiceOffering } from "@/lib/data/home";
 
-export function ServiceHighlights() {
+export async function ServiceHighlights() {
+  const locale = (await getLocale()) as "ja" | "en";
+  const offering = getServiceOffering(locale);
   return (
     <section className="pb-16 md:pb-20">
       <Container className="space-y-8">
@@ -19,7 +22,7 @@ export function ServiceHighlights() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 space-y-3">
             <h3 className="text-lg font-semibold">向いているケース</h3>
             <ul className="space-y-2 text-sm text-muted">
-              {serviceOffering.suits.map((item) => (
+              {offering.suits.map((item) => (
                 <li key={item}>・{item}</li>
               ))}
             </ul>
@@ -27,7 +30,7 @@ export function ServiceHighlights() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 space-y-3">
             <h3 className="text-lg font-semibold">向いていないケース</h3>
             <ul className="space-y-2 text-sm text-muted">
-              {serviceOffering.unsuited.map((item) => (
+              {offering.unsuited.map((item) => (
                 <li key={item}>・{item}</li>
               ))}
             </ul>
@@ -35,7 +38,7 @@ export function ServiceHighlights() {
           <div className="rounded-2xl border border-white/10 bg-white/5 p-5 space-y-3">
             <h3 className="text-lg font-semibold">料金レンジ（目安）</h3>
             <ul className="space-y-2 text-sm text-muted">
-              {serviceOffering.pricing.map((tier) => (
+              {offering.pricing.map((tier) => (
                 <li key={tier.label} className="flex items-center justify-between">
                   <span className="font-semibold text-white">{tier.label}</span>
                   <span>{tier.range}</span>

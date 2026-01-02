@@ -193,13 +193,13 @@ ${formData.company || "企業"}からのご相談です。
                 </div>
               </div>
 
-              <Button 
+              <button 
                 onClick={handleNextStep}
                 disabled={!formData.name || !formData.email || !formData.description}
-                className="w-full"
+                className="w-full px-6 py-3 bg-accent text-black font-medium rounded-lg hover:bg-accent/80 disabled:opacity-50 transition"
               >
                 確認画面へ →
-              </Button>
+              </button>
             </div>
           )}
 
@@ -247,12 +247,12 @@ ${formData.company || "企業"}からのご相談です。
                 >
                   戻る
                 </button>
-                <Button 
+                <button 
                   onClick={handleSubmit}
-                  className="flex-1"
+                  className="flex-1 px-4 py-3 bg-accent text-black font-medium rounded-lg hover:bg-accent/80 transition"
                 >
                   送信する →
-                </Button>
+                </button>
               </div>
             </div>
           )}
