@@ -1,0 +1,164 @@
+{
+  "nav": {
+    "brand": "Yachimat Creative Studio",
+    "works": "Works",
+    "service": "Service",
+    "how": "How We Work",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "相談してみる",
+    "langEn": "English",
+    "langJa": "日本語"
+  },
+  "home": {
+    "kicker": "AI ANIME STUDIO",
+    "title": "制約のある現場で、成立するアニメを。",
+    "description": "予算・納期・条件の制限があっても、AIの力を借りて「成立」に導くアニメを制作します。",
+    "primaryCta": "相談してみる",
+    "secondaryCta": "実績を見る",
+    "highlights": {
+      "purpose": "成立する映像を最短で",
+      "flow": "設計は人間、生成はAI",
+      "delivery": "初期ロードで動画なし"
+    },
+    "worksKicker": "Featured Works",
+    "worksTitle": "実績",
+    "worksAll": "すべて見る →",
+    "whyTitle": "なぜ「成立」できるのか",
+    "whyDescription": "AIは魔法ではありません。人が設計し、リスクを評価し、生成と手作業を組み合わせることで、限られたリソースでも成立に向かう映像を作ります。",
+    "whyCta": "制作プロセスを見る",
+    "contactTitle": "まずはご相談ください",
+    "contactDescription": "具体的な内容が固まっていなくても構いません。予算や制約の情報をヒアリングさせていただければ、成立に向けた道筋をご提案します。",
+    "contactPrimary": "相談してみる",
+    "contactSecondary": "フローを見る"
+  },
+  "works": {
+    "kicker": "WORKS",
+    "title": "実績",
+    "description": "制約のある現場で、どのように「成立」させたか。目的・条件・解決法を併せて紹介します。",
+    "purpose": "目的",
+    "constraints": "条件",
+    "solution": "解決法",
+    "ctaTitle": "あなたの案件も相談できます",
+    "ctaDescription": "似たような予算や納期、条件でお困りのことがあれば、まずはお気軽にご相談ください。",
+    "ctaButton": "相談してみる"
+  },
+  "service": {
+    "kicker": "SERVICE",
+    "title": "AI映像制作",
+    "description": "企画・制作から納品まで一貫して対応。AIの力を借りて、制約の中でも高品質に成立する映像を制作します。",
+    "plans": {
+      "light": {
+        "name": "Light",
+        "price": "10～30万円",
+        "desc": "シンプルな映像・ショート施策向け",
+        "features": ["30秒～1分程度", "既存素材活用", "1～2週間で納品"]
+      },
+      "standard": {
+        "name": "Standard",
+        "badge": "MOST POPULAR",
+        "price": "30～100万円",
+        "desc": "本格的なプロモーション施策",
+        "features": ["1～3分程度", "AI複合生成含む", "AI補助技法適用", "2～4週間で納品"]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "100万円～",
+        "desc": "大規模・複雑なプロジェクト",
+        "features": ["3分以上対応", "フル制作", "高解像度制作対応", "複数回の修正を前提"]
+      }
+    },
+    "goodCasesTitle": "向いているケース",
+    "badCasesTitle": "向いていないケース",
+    "goodCases": [
+      "予算や納期に制約があるが、クオリティは妥協したくない",
+      "撮影が難しい状況で映像を作りたい",
+      "AIを活用したいが、どう実装するかわからない",
+      "少人数・リモートで完結させたい",
+      "コンセプトが固まっていないため、一緒に考えたい"
+    ],
+    "badCases": [
+      "完全にキャラクターの一貫性を前提とした作画が必要な場合",
+      "完全な実写制作を前提に、設定だけ高クオリティを希望",
+      "極端に短い納期で大規模な制作"
+    ],
+    "ctaTitle": "対応可能かどうか、まずはご相談ください",
+    "ctaDescription": "ざっくりとした内容でも構いません。予算や納期をお伝えいただければ、お答えします。",
+    "ctaButton": "相談してみる"
+  },
+  "how": {
+    "kicker": "HOW WE WORK",
+    "title": "制作プロセス",
+    "description": "AIは強力なツールですが、魔法ではありません。人が設計し、必要な部分でAIを活用することで、制約の中でも「成立」する映像を作ります。",
+    "steps": [
+      { "number": "01", "phase": "入力段階", "title": "ヒアリング・設計", "desc": "目的・納期・素材をヒアリングし、ゴールを明確化。AIの役割を設計します。" },
+      { "number": "02", "phase": "入力段階", "title": "構想・脚本", "desc": "映像の構成を決め、何をどう伝えるかを設計。全体の骨格を固めます。" },
+      { "number": "03", "phase": "処理段階", "title": "素材生成・収集", "desc": "AI生成と素材収集を組み合わせ、必要に応じて既存素材のグレードアップも行います。" },
+      { "number": "04", "phase": "処理段階", "title": "編集・仕上げ", "desc": "合成・調色・音声・モーションを重ね、完成度を高めます。" }
+    ],
+    "prosTitle": "得意なこと",
+    "consTitle": "不得意なこと",
+    "pros": ["短い納期のタスク", "物量の処理", "一定のクオリティ確保", "バリエーション生成"],
+    "cons": ["緻密なロケーション再現", "ストーリーテリングの妙", "ブランド固有の深い文脈", "撮影ニュアンスの再現"],
+    "whyTitle": "なぜ「成立」すると言えるのか",
+    "whyDescription": "映像制作では「成立」が最優先。目的に沿い、制約下でも最適な手段を組み合わせることで、現実的な成果に到達します。AIと人の設計を分担し、コストと時間を圧縮しながら成立を実現します。",
+    "ctaTitle": "プロセスについてもっと知りたい方へ",
+    "ctaDescription": "具体的な案件でどう進めるか、詳しくお話しします。",
+    "ctaButton": "相談してみる"
+  },
+  "about": {
+    "kicker": "ABOUT",
+    "title": "スタンス",
+    "description": "AI映像制作を手がけていますが、「AIだから何でもできる」とは言いません。制約条件を理解し、人が設計し、AIを選択肢として活用することで、成立に向かう映像を作ります。",
+    "beliefsTitle": "3つの信条",
+    "beliefs": [
+      { "number": "01", "title": "成果から逆算する", "desc": "「良い映像」ではなく「成立する映像」を重視。目的に沿ったクオリティと納期・予算を両立します。" },
+      { "number": "02", "title": "制約を受け入れる", "desc": "予算・納期・条件を受容し、その中で最善の手段を提案します。" },
+      { "number": "03", "title": "選択として使う", "desc": "AIは魔法ではなく、設計された選択肢のひとつ。人の裁量と組み合わせます。" }
+    ],
+    "ctaTitle": "考え方に共感いただけたら",
+    "ctaDescription": "お気軽にご相談ください。",
+    "ctaButton": "相談してみる"
+  },
+  "contact": {
+    "kicker": "CONTACT",
+    "title": "相談する",
+    "description": "具体的な内容が固まっていなくても構いません。ざっくりとした相談でもお気軽にどうぞ。",
+    "steps": ["入力", "確認"],
+    "labels": {
+      "name": "お名前",
+      "email": "メールアドレス",
+      "company": "会社名・組織名",
+      "budget": "予算感",
+      "timeline": "希望納期",
+      "description": "相談内容"
+    },
+    "placeholders": {
+      "name": "山田太郎",
+      "email": "example@company.com",
+      "company": "株式会社●●",
+      "description": "ざっくりとした相談でも構いません。どんな映像を、何の目的で作りたいか、何に困っているのかをお聞かせください。"
+    },
+    "options": {
+      "budget": ["10万円未満", "10～30万円", "30～100万円", "100万円以上"],
+      "timeline": ["1週間以内", "1ヶ月以内", "3ヶ月以内", "相談して決めたい"]
+    },
+    "aiDraft": "AIで下書きを提案",
+    "next": "確認画面へ →",
+    "back": "戻る",
+    "submit": "送信する →",
+    "confirmTitle": "入力内容の確認",
+    "aiDraftTitle": "🤖 AI下書き提案"
+  },
+  "footer": {
+    "brand": "STUDIO",
+    "tagline": "AI映像制作スタジオ。制約のある現場で、成立する映像を。",
+    "pages": "Pages",
+    "other": "Other",
+    "top": "Top",
+    "contact": "Contact",
+    "contactCta": "相談してみる",
+    "copyright": "All rights reserved."
+  }
+}
+

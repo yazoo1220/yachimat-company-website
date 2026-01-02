@@ -1,0 +1,163 @@
+{
+  "nav": {
+    "brand": "Yachimat Creative Studio",
+    "works": "Works",
+    "service": "Service",
+    "how": "How We Work",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Contact Us",
+    "langEn": "English",
+    "langJa": "日本語"
+  },
+  "home": {
+    "kicker": "AI ANIME STUDIO",
+    "title": "Anime that ships, even with constraints.",
+    "description": "Tight budgets, short timelines, strict conditions—we use AI plus human direction to deliver.",
+    "primaryCta": "Contact Us",
+    "secondaryCta": "View Works",
+    "highlights": {
+      "purpose": "Fast path to a shippable anime",
+      "flow": "Human-led design, AI for generation",
+      "delivery": "No video load on first paint"
+    },
+    "worksKicker": "Featured Works",
+    "worksTitle": "Works",
+    "worksAll": "View all →",
+    "whyTitle": "Why we can deliver",
+    "whyDescription": "AI is not magic. We design, assess risk, and combine generation with manual craft so the anime actually ships within constraints.",
+    "whyCta": "See our process",
+    "contactTitle": "Start with a conversation",
+    "contactDescription": "Rough ideas are welcome. Share budget and constraints—we'll propose a path to a shippable anime.",
+    "contactPrimary": "Contact Us",
+    "contactSecondary": "See the flow"
+  },
+  "works": {
+    "kicker": "WORKS",
+    "title": "Works",
+    "description": "How we shipped under constraints—objectives, conditions, and solutions.",
+    "purpose": "Objective",
+    "constraints": "Constraints",
+    "solution": "Solution",
+    "ctaTitle": "We can help with your project too",
+    "ctaDescription": "Similar budget or timeline challenges? Let's talk.",
+    "ctaButton": "Contact Us"
+  },
+  "service": {
+    "kicker": "SERVICE",
+    "title": "AI Film Production",
+    "description": "End-to-end from concept to delivery. Using AI as leverage to ship within constraints.",
+    "plans": {
+      "light": {
+        "name": "Light",
+        "price": "¥100k–300k",
+        "desc": "Short, simple pieces",
+        "features": ["~30–60 sec", "Uses existing assets", "1–2 weeks"]
+      },
+      "standard": {
+        "name": "Standard",
+        "badge": "MOST POPULAR",
+        "price": "¥300k–1M",
+        "desc": "Core promo pieces",
+        "features": ["~1–3 min", "Includes AI generation", "AI-assisted finishing", "2–4 weeks"]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "¥1M+",
+        "desc": "Large or complex projects",
+        "features": ["3+ minutes", "Full production", "High-res delivery", "Multiple revision rounds"]
+      }
+    },
+    "goodCasesTitle": "Best fit for",
+    "badCasesTitle": "Not a fit for",
+    "goodCases": [
+      "Need quality but have budget/timeline constraints",
+      "Can't easily shoot on location",
+      "Want AI leverage but don't know how to apply it",
+      "Small team / remote-first",
+      "Concept not solid yet—want to shape it together"
+    ],
+    "badCases": [
+      "Character consistency across episodes is mandatory",
+      "Expect live-action quality without live-action scope",
+      "Extremely short deadlines for large scope"
+    ],
+    "ctaTitle": "Wondering if we're a fit? Let's talk.",
+    "ctaDescription": "Rough briefs are fine. Share budget and timeline— we'll respond.",
+    "ctaButton": "Contact Us"
+  },
+  "how": {
+    "kicker": "HOW WE WORK",
+    "title": "Production process",
+    "description": "AI is powerful, not magic. We design, then apply AI where it helps, to ship under constraints.",
+    "steps": [
+      { "number": "01", "phase": "Input", "title": "Discovery & design", "desc": "Clarify goal, timeline, and assets; define AI's role." },
+      { "number": "02", "phase": "Input", "title": "Concept & script", "desc": "Decide what to say and how to say it. Build the spine." },
+      { "number": "03", "phase": "Production", "title": "Generate & collect", "desc": "Combine AI generation with curated assets; upgrade existing when useful." },
+      { "number": "04", "phase": "Finishing", "title": "Edit & finish", "desc": "Composite, grade, sound, motion; raise the finish level." }
+    ],
+    "prosTitle": "Where AI excels",
+    "consTitle": "Where AI struggles",
+    "pros": ["Short timelines", "High volume tasks", "Consistent quality floor", "Fast variations"],
+    "cons": ["Exact location realism", "Nuanced storytelling", "Deep brand nuance", "Live-action subtleties"],
+    "whyTitle": "Why we can say it ships",
+    "whyDescription": "Shipping matters more than perfection. We match means to constraints—using AI and human craft—to deliver within real-world limits.",
+    "ctaTitle": "Want the detailed process?",
+    "ctaDescription": "We'll walk through how we'd handle your case.",
+    "ctaButton": "Contact Us"
+  },
+  "about": {
+    "kicker": "ABOUT",
+    "title": "Stance",
+    "description": "AI is a tool, not magic. We design with constraints in mind, use AI as an option, and keep the goal of a shippable film first.",
+    "beliefsTitle": "Three beliefs",
+    "beliefs": [
+      { "number": "01", "title": "Work backwards from outcomes", "desc": "Focus on a shippable film, not just a 'good' one. Balance quality with budget and time." },
+      { "number": "02", "title": "Embrace constraints", "desc": "Accept budget/time limits and propose the best options within them." },
+      { "number": "03", "title": "Use AI as a choice", "desc": "AI isn't magic; it's a designed option combined with human judgment." }
+    ],
+    "ctaTitle": "If this resonates",
+    "ctaDescription": "Let's talk.",
+    "ctaButton": "Contact Us"
+  },
+  "contact": {
+    "kicker": "CONTACT",
+    "title": "Contact",
+    "description": "Rough ideas are welcome. Feel free to reach out.",
+    "steps": ["Input", "Confirm"],
+    "labels": {
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "budget": "Budget",
+      "timeline": "Timeline",
+      "description": "Project notes"
+    },
+    "placeholders": {
+      "name": "Taro Yamada",
+      "email": "example@company.com",
+      "company": "ACME Inc.",
+      "description": "Share goals, type of film, constraints, and anything you're unsure about."
+    },
+    "options": {
+      "budget": ["Under ¥100k", "¥100k–300k", "¥300k–1M", "¥1M+"],
+      "timeline": ["Within 1 week", "Within 1 month", "Within 3 months", "Let's decide together"]
+    },
+    "aiDraft": "AI draft suggestion",
+    "next": "Review →",
+    "back": "Back",
+    "submit": "Send →",
+    "confirmTitle": "Review your info",
+    "aiDraftTitle": "🤖 AI draft"
+  },
+  "footer": {
+    "brand": "STUDIO",
+    "tagline": "AI film studio. Shipping within constraints.",
+    "pages": "Pages",
+    "other": "Other",
+    "top": "Top",
+    "contact": "Contact",
+    "contactCta": "Contact Us",
+    "copyright": "All rights reserved."
+  }
+}

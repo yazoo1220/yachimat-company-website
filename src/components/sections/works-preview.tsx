@@ -1,22 +1,27 @@
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
-import { worksPreview } from "@/lib/data/home";
+import { getLocale, getTranslations } from "next-intl/server";
+import { getWorksPreview } from "@/lib/data/home";
 
-export function WorksPreview() {
+export async function WorksPreview() {
+  const locale = (await getLocale()) as "ja" | "en";
+  const t = await getTranslations("home");
+  const preview = getWorksPreview(locale);
+
   return (
     <section className="bg-surface pb-16 pt-4 md:pb-20">
       <Container className="space-y-8">
         <div className="flex items-center justify-between">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.3em] text-muted">Featured Works</p>
-            <h2 className="text-2xl md:text-3xl font-semibold">実績</h2>
+            <p className="text-[11px] uppercase tracking-[0.3em] text-muted">{t("worksKicker")}</p>
+            <h2 className="text-2xl md:text-3xl font-semibold">{t("worksTitle")}</h2>
           </div>
-          <Button href="/works" variant="ghost" className="text-sm">
-            すべて見る →
+          <Button href={`/${locale}/works`} variant="ghost" className="text-sm">
+            {t("worksAll")}
           </Button>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
-          {worksPreview.map((work) => (
+          {preview.map((work) => (
             <article
               key={work.title}
               className="group overflow-hidden rounded-2xl border border-white/10 bg-surface-2 shadow-[0_16px_40px_rgba(0,0,0,0.35)]"
@@ -30,8 +35,8 @@ export function WorksPreview() {
                 </div>
               </div>
               <div className="space-y-2 p-4 text-sm text-muted">
-                <p>目的：{work.purpose}</p>
-                <p>制約：{work.constraints}</p>
+                <p><strong>{locale === "ja" ? "目的" : "Objective"}：</strong>{work.purpose}</p>
+                <p><strong>{locale === "ja" ? "条件" : "Constraints"}：</strong>{work.constraints}</p>
               </div>
             </article>
           ))}

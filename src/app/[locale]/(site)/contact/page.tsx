@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { useTranslations, useLocale } from "next-intl";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 
@@ -15,6 +16,8 @@ interface FormData {
 }
 
 export default function ContactPage() {
+  const t = useTranslations("contact");
+  const locale = useLocale();
   const [step, setStep] = useState<FormStep>("input");
   const [formData, setFormData] = useState<FormData>({
     name: "",
@@ -58,11 +61,10 @@ ${formData.company || "企業"}からのご相談です。
       {/* Page Header */}
       <section className="border-b border-white/10 px-6 py-16 lg:px-12">
         <Container className="space-y-4">
-          <p className="text-xs uppercase tracking-[0.3em] text-muted">CONTACT</p>
-          <h1 className="text-4xl md:text-5xl font-extrabold">相談する</h1>
+          <p className="text-xs uppercase tracking-[0.3em] text-muted">{t("kicker")}</p>
+          <h1 className="text-4xl md:text-5xl font-extrabold">{t("title")}</h1>
           <p className="text-base text-muted max-w-2xl">
-            具体的な内容が固まっていなくても構いません。<br />
-            ざっくりとした相談でもお気軽にどうぞ。
+            {t("description")}
           </p>
         </Container>
       </section>
@@ -75,14 +77,14 @@ ${formData.company || "企業"}からのご相談です。
             <div className="flex items-center justify-center w-8 h-8 rounded-full bg-accent text-black font-semibold text-sm">
               1
             </div>
-            <p className="text-sm">入力</p>
+            <p className="text-sm">{t("steps.0")}</p>
             <div className="flex-1 h-0.5 bg-white/10" />
             <div className={`flex items-center justify-center w-8 h-8 rounded-full font-semibold text-sm ${
               step === "confirm" ? "bg-accent text-black" : "bg-white/10 text-muted"
             }`}>
               2
             </div>
-            <p className="text-sm">確認</p>
+            <p className="text-sm">{t("steps.1")}</p>
           </div>
 
           {/* Input Step */}
