@@ -107,14 +107,16 @@ export function SiteHeader() {
                 </Link>
               );
             })}
-            <Button
-              href={`/${locale}/contact`}
-              className="mt-2 w-full"
-              variant="primary"
-              onClick={() => setIsMenuOpen(false)}
+            <button
+              onClick={(e) => {
+                e.preventDefault();
+                window.location.href = `/${locale}/contact`;
+                setIsMenuOpen(false);
+              }}
+              className="mt-2 w-full px-6 py-3 bg-accent text-black font-medium rounded-lg hover:bg-accent/80 transition"
             >
               {t("cta")}
-            </Button>
+            </button>
           </nav>
         </div>
       )}
