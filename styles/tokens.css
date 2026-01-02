@@ -1,0 +1,10 @@
+:root {
+  --color-surface: #0e0f12;
+  --color-surface-2: #15171b;
+  --color-text: #e9edf3;
+  --color-muted: #8c919b;
+  --color-accent: #f0a020;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --shadow-card: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
